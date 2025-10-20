@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  background-color: goldenrod;
+}
+
+main div {
+  color: white;
+  width: 5rem;
+  aspect-ratio: 1/1;
+  background-color: teal;
+}
+
+main div:hover {
+  background-color: brown;
+}
